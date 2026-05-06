@@ -1,0 +1,12 @@
+$ const showButton = $global.url.searchParams.get('id') === '2';
+
+<h1>Hello World</h1>
+
+<container>
+    <if(showButton)>
+        <count-button/>
+    </if>
+    <else>
+        <p>No button here.</p>
+    </else>
+</container>

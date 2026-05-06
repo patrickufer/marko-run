@@ -1,0 +1,18 @@
+{
+  "name": "marko-run",
+  "version": "1.0.0",
+  "description": "Marko Run Sandbox App",
+  "license": "ISC",
+  "author": "Patrick Ufer",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "scripts": {
+    "start": "marko-run dev",
+    "build": "marko-run build",
+    "preview": "marko-run preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@marko/run": "^0.10.0"
+  }
+}
